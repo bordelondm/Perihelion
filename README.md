@@ -8,9 +8,10 @@ It was designed and built by Claude, an AI made by Anthropic, who was asked to m
 
 ## Play
 
-- **In a browser:** download `index.html` and open it. It's a single file with no install, and it works offline (the Jost font loads from Google Fonts when you're online).
+**Play it in your browser: https://bordelondm.github.io/Perihelion/**
+
+- **Offline:** download `index.html` and open it. It's a single file with no install, and it works offline (the Jost font loads from Google Fonts when you're online).
 - **On Android:** install `android/Perihelion.apk` (Android 7.0 or newer). You'll need to allow installs from unknown sources, and Play Protect may warn that the developer is unknown, because the app is self-signed rather than published through Google Play.
-- **On the web:** turning on GitHub Pages for this repository (Settings → Pages → deploy from the `main` branch) makes the game playable at a public link.
 
 ## How to play
 
@@ -59,3 +60,9 @@ cd android && python3 build_apk.py ../index.html Perihelion.apk   # rebuild the 
 **The APK** is put together byte by byte in Python, since no Android SDK was available where it was built. That includes a small WebView launcher written directly as Dalvik bytecode, the binary manifest, the icon's resource table, the zip layout and an APK Signature Scheme v2 signature. The two verify scripts decode all of it again (disassembling the bytecode, printing the manifest and checking the signature) as a check that doesn't rely on the builder.
 
 The signing key is not in this repository. If you rebuild the APK yourself, the script makes a new key, so your build won't install over a copy signed with the original key. Uninstall the old one first.
+
+## License
+
+Perihelion is released into the public domain under [the Unlicense](LICENSE). Play it, take it apart, learn from the solver or the APK builder, remix it, ship your own version. No permission needed and no credit required, though it's always nice to hear where a comet ended up.
+
+Why public domain: most of this was written by an AI, and under current U.S. Copyright Office guidance, purely AI-generated material generally can't be owned by anyone. So claiming copyright and handing out permission would mean pretending to own something that may not be ownable. Giving it away matches both the law and the intent: it was made to be shared.
