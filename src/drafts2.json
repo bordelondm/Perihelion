@@ -1,0 +1,399 @@
+[
+{
+"name": "Rubble",
+"hint": "Asteroids have no pull, but they'll stop you cold. Find the gap.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "rock",
+"x": 150,
+"y": 760,
+"r": 40,
+"seed": 1
+},
+{
+"t": "rock",
+"x": 330,
+"y": 720,
+"r": 36,
+"seed": 2
+},
+{
+"t": "rock",
+"x": 560,
+"y": 740,
+"r": 42,
+"seed": 3
+},
+{
+"t": "rock",
+"x": 760,
+"y": 700,
+"r": 38,
+"seed": 4
+},
+{
+"t": "planet",
+"x": 450,
+"y": 380,
+"r": 52,
+"m": 55000000.0,
+"hue": 30
+}
+],
+"wells": 1,
+"preview": 1.0,
+"n": 4,
+"maxT": 4.5,
+"near": [
+[
+450,
+380,
+170
+]
+]
+},
+{
+"name": "Fog",
+"hint": "Nebulae are thick. You'll slow down inside one.",
+"start": [
+250,
+1250
+],
+"bodies": [
+{
+"t": "nebula",
+"x": 450,
+"y": 720,
+"r": 220,
+"k": 0.9,
+"seed": 11
+},
+{
+"t": "planet",
+"x": 640,
+"y": 380,
+"r": 54,
+"m": 60000000.0,
+"hue": 175
+}
+],
+"wells": 1,
+"preview": 0.9,
+"n": 4,
+"maxT": 5
+},
+{
+"name": "Heartbeat",
+"hint": "Pulsars breathe. Their pull rises and falls. Watch the rhythm.",
+"start": [
+220,
+1250
+],
+"bodies": [
+{
+"t": "pulsar",
+"x": 520,
+"y": 600,
+"r": 28,
+"m": 130000000.0,
+"per": 2.2,
+"ph": 0
+},
+{
+"t": "planet",
+"x": 250,
+"y": 330,
+"r": 40,
+"m": 30000000.0,
+"hue": 330
+}
+],
+"wells": 1,
+"preview": 0.9,
+"n": 5,
+"maxT": 5,
+"near": [
+[
+520,
+600,
+240
+]
+],
+"minT": 2.0,
+"minV": 260
+},
+{
+"name": "Shortcut",
+"hint": "Wormholes join two places. Your speed carries through.",
+"start": [
+600,
+1250
+],
+"bodies": [
+{
+"t": "worm",
+"x": 230,
+"y": 950,
+"x2": 690,
+"y2": 330,
+"r": 42
+},
+{
+"t": "planet",
+"x": 330,
+"y": 450,
+"r": 50,
+"m": 45000000.0,
+"hue": 290
+}
+],
+"wells": 1,
+"preview": 0.9,
+"n": 4,
+"maxT": 4.5
+},
+{
+"name": "Counterpoint",
+"hint": "Numbered notes must be played in order. Others won't sound until it's their turn.",
+"start": [
+300,
+1250
+],
+"seq": true,
+"bodies": [
+{
+"t": "planet",
+"x": 470,
+"y": 640,
+"r": 60,
+"m": 75000000.0,
+"hue": 45
+}
+],
+"wells": 1,
+"preview": 0.9,
+"n": 5,
+"maxT": 5
+},
+{
+"name": "Ice Moon",
+"hint": "Stone and orbit together.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "planet",
+"x": 470,
+"y": 600,
+"r": 56,
+"m": 60000000.0,
+"hue": 195
+},
+{
+"t": "moon",
+"cx": 470,
+"cy": 600,
+"R": 200,
+"w": -0.7,
+"ph": 1.2,
+"r": 18,
+"m": 6000000.0,
+"hue": 210
+},
+{
+"t": "rock",
+"x": 230,
+"y": 940,
+"r": 34,
+"seed": 5
+},
+{
+"t": "rock",
+"x": 720,
+"y": 980,
+"r": 30,
+"seed": 6
+},
+{
+"t": "rock",
+"x": 160,
+"y": 300,
+"r": 30,
+"seed": 7
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 5,
+"maxT": 5
+},
+{
+"name": "Undertow",
+"hint": "Slow fog, hungry dark.",
+"start": [
+180,
+1250
+],
+"bodies": [
+{
+"t": "nebula",
+"x": 330,
+"y": 520,
+"r": 200,
+"k": 1.1,
+"seed": 12
+},
+{
+"t": "hole",
+"x": 600,
+"y": 780,
+"r": 20,
+"m": 125000000.0
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 5,
+"maxT": 3.6,
+"near": [
+[
+330,
+520,
+200
+]
+]
+},
+{
+"name": "Twin Gates",
+"hint": "Fly through the gate in the stars twice, if you like.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "worm",
+"x": 140,
+"y": 720,
+"x2": 760,
+"y2": 720,
+"r": 40
+},
+{
+"t": "planet",
+"x": 450,
+"y": 430,
+"r": 50,
+"m": 55000000.0,
+"hue": 120
+},
+{
+"t": "planet",
+"x": 450,
+"y": 980,
+"r": 42,
+"m": 35000000.0,
+"hue": 340
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 5,
+"maxT": 5.5
+},
+{
+"name": "Fugue",
+"hint": "In order, on the beat.",
+"start": [
+650,
+1250
+],
+"seq": true,
+"bodies": [
+{
+"t": "pulsar",
+"x": 320,
+"y": 600,
+"r": 26,
+"m": 90000000.0,
+"per": 2.6,
+"ph": 1.5
+},
+{
+"t": "planet",
+"x": 660,
+"y": 820,
+"r": 44,
+"m": 40000000.0,
+"hue": 260
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 5,
+"maxT": 5.5
+},
+{
+"name": "Aphelion",
+"hint": "The far point of the orbit. Everything strange, all at once.",
+"start": [
+450,
+1250
+],
+"seq": true,
+"bodies": [
+{
+"t": "worm",
+"x": 180,
+"y": 1060,
+"x2": 640,
+"y2": 520,
+"r": 40
+},
+{
+"t": "nebula",
+"x": 430,
+"y": 330,
+"r": 160,
+"k": 0.7,
+"seed": 13
+},
+{
+"t": "pulsar",
+"x": 230,
+"y": 520,
+"r": 26,
+"m": 70000000.0,
+"per": 3,
+"ph": 0
+},
+{
+"t": "rock",
+"x": 620,
+"y": 930,
+"r": 32,
+"seed": 8
+},
+{
+"t": "rock",
+"x": 700,
+"y": 1000,
+"r": 26,
+"seed": 9
+}
+],
+"wells": 2,
+"preview": 0.7,
+"n": 6,
+"maxT": 5.5,
+"warp": true,
+"minT": 2.0,
+"minV": 360
+}
+]

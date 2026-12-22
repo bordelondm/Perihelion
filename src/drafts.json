@@ -1,0 +1,378 @@
+[
+{
+"name": "First Light",
+"hint": "Drag outward from the comet to aim. Gather every note, then enter the gate.",
+"start": [
+300,
+1220
+],
+"bodies": [],
+"wells": 0,
+"preview": 3,
+"v": [
+120,
+-560
+],
+"n": 3,
+"T": 1.85,
+"minV": 400,
+"maxT": 4.0,
+"minT": 2.4
+},
+{
+"name": "Gentle Pull",
+"hint": "Planets pull. Your dotted line shows the start of the flight.",
+"start": [
+220,
+1240
+],
+"bodies": [
+{
+"t": "planet",
+"x": 470,
+"y": 680,
+"r": 62,
+"m": 39100000,
+"hue": 28
+}
+],
+"wells": 0,
+"preview": 1.4,
+"n": 4,
+"maxT": 4.6,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Your Own Gravity",
+"hint": "Tap empty space to place a well. Drag it to bend the path.",
+"start": [
+450,
+1240
+],
+"bodies": [],
+"solWells": [
+[
+600,
+760
+]
+],
+"wells": 1,
+"preview": 1.2,
+"n": 3,
+"minV": 400,
+"maxT": 4,
+"minT": 2.4
+},
+{
+"name": "Slingshot",
+"hint": "Swing close around a planet and let it throw you.",
+"start": [
+300,
+1240
+],
+"bodies": [
+{
+"t": "planet",
+"x": 520,
+"y": 560,
+"r": 70,
+"m": 69000000,
+"hue": 200
+}
+],
+"wells": 0,
+"preview": 1.0,
+"n": 4,
+"maxT": 5.4,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Binary",
+"hint": "Two masses. Thread the needle between them.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "planet",
+"x": 280,
+"y": 620,
+"r": 56,
+"m": 46000000,
+"hue": 330
+},
+{
+"t": "planet",
+"x": 640,
+"y": 780,
+"r": 48,
+"m": 36800000,
+"hue": 180
+}
+],
+"wells": 0,
+"preview": 1.0,
+"n": 5,
+"maxT": 5.8,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Repulse",
+"hint": "White stars push instead of pull.",
+"start": [
+600,
+1250
+],
+"bodies": [
+{
+"t": "repel",
+"x": 470,
+"y": 330,
+"r": 24,
+"m": 45000000.0
+},
+{
+"t": "planet",
+"x": 280,
+"y": 820,
+"r": 52,
+"m": 34000000.0,
+"hue": 95
+}
+],
+"wells": 1,
+"preview": 0.9,
+"n": 4,
+"maxT": 5.3,
+"minV": 400,
+"minT": 2.2
+},
+{
+"name": "Moonrise",
+"hint": "Moons keep moving once you launch. Time it.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "planet",
+"x": 450,
+"y": 650,
+"r": 58,
+"m": 50600000,
+"hue": 250
+},
+{
+"t": "moon",
+"cx": 450,
+"cy": 650,
+"R": 190,
+"w": 0.8,
+"ph": 0,
+"r": 20,
+"m": 8050000,
+"hue": 45
+}
+],
+"wells": 0,
+"preview": 1.0,
+"n": 4,
+"maxT": 5.6,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Horizon",
+"hint": "Nothing escapes the dark one. Skim its edge.",
+"start": [
+200,
+1240
+],
+"bodies": [
+{
+"t": "hole",
+"x": 470,
+"y": 640,
+"r": 22,
+"m": 130000000.0
+}
+],
+"wells": 1,
+"preview": 0.9,
+"n": 5,
+"maxT": 5.7,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Lens",
+"hint": "Three bodies, one clean line.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "planet",
+"x": 250,
+"y": 850,
+"r": 44,
+"m": 32200000,
+"hue": 10
+},
+{
+"t": "planet",
+"x": 650,
+"y": 600,
+"r": 50,
+"m": 41400000,
+"hue": 160
+},
+{
+"t": "planet",
+"x": 300,
+"y": 330,
+"r": 40,
+"m": 27600000,
+"hue": 280
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 6,
+"maxT": 6.3,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Pendulum",
+"hint": "Push, then pull.",
+"start": [
+700,
+1250
+],
+"bodies": [
+{
+"t": "repel",
+"x": 640,
+"y": 760,
+"r": 24,
+"m": 34000000.0
+},
+{
+"t": "planet",
+"x": 320,
+"y": 520,
+"r": 60,
+"m": 60000000.0,
+"hue": 300
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 5,
+"maxT": 6.3999999999999995,
+"minV": 400,
+"minT": 2.2
+},
+{
+"name": "Tides",
+"hint": "Two moons on one world.",
+"start": [
+450,
+1250
+],
+"bodies": [
+{
+"t": "planet",
+"x": 450,
+"y": 620,
+"r": 52,
+"m": 46000000,
+"hue": 205
+},
+{
+"t": "moon",
+"cx": 450,
+"cy": 620,
+"R": 170,
+"w": 1.0,
+"ph": 0.5,
+"r": 17,
+"m": 6900000,
+"hue": 40
+},
+{
+"t": "moon",
+"cx": 450,
+"cy": 620,
+"R": 280,
+"w": -0.6,
+"ph": 3.6,
+"r": 19,
+"m": 9200000,
+"hue": 340
+}
+],
+"wells": 1,
+"preview": 0.8,
+"n": 5,
+"maxT": 6.5,
+"minV": 400,
+"minT": 2.4
+},
+{
+"name": "Perihelion",
+"hint": "Everything you've learned, at once.",
+"start": [
+160,
+1250
+],
+"bodies": [
+{
+"t": "hole",
+"x": 470,
+"y": 820,
+"r": 20,
+"m": 78200000
+},
+{
+"t": "planet",
+"x": 680,
+"y": 400,
+"r": 50,
+"m": 41400000,
+"hue": 20
+},
+{
+"t": "moon",
+"cx": 680,
+"cy": 400,
+"R": 150,
+"w": 0.9,
+"ph": 2,
+"r": 15,
+"m": 5750000,
+"hue": 200
+},
+{
+"t": "repel",
+"x": 220,
+"y": 420,
+"r": 22,
+"m": 27600000
+}
+],
+"wells": 2,
+"preview": 0.7,
+"n": 6,
+"maxT": 6.8,
+"minV": 400,
+"minT": 2.4
+}
+]
